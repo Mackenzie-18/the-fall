@@ -1,0 +1,412 @@
+[
+  {
+    "id": "archimedes",
+    "name": "Archimedes",
+    "file": "Domenico-Fetti Archimedes 1620.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg",
+    "author": "Domenico Fetti",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "aristotle",
+    "name": "Aristotle",
+    "file": "Aristotle Altemps Inv8575.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+    "author": "After Lysippos",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "ptolemy",
+    "name": "Ptolemy",
+    "file": "Ptolemy 1476 with armillary sphere model.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ptolemy_1476_with_armillary_sphere_model.jpg",
+    "author": "Justus van Gent / Pedro Berruguete",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "copernicus",
+    "name": "Nicolaus Copernicus",
+    "file": "Nikolaus Kopernikus MOT.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nikolaus_Kopernikus_MOT.jpg",
+    "author": "Unknown authorUnknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "kepler",
+    "name": "Johannes Kepler",
+    "file": "JKepler.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:JKepler.jpg",
+    "author": "August Köhler [1]",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "galileo",
+    "name": "Galileo Galilei",
+    "file": "Galileo Galilei (1564-1642) RMG BHC2700.tiff",
+    "source": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff",
+    "author": "Justus Sustermans",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "carnot",
+    "name": "Nicolas Léonard Sadi Carnot",
+    "file": "Sadi Carnot.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sadi_Carnot.jpeg",
+    "author": "Louis-Léopold Boilly",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "joule",
+    "name": "James Prescott Joule",
+    "file": "Joule James sitting.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Joule_James_sitting.jpg",
+    "author": "Henry Roscoe",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "clausius",
+    "name": "Rudolf Clausius",
+    "file": "Rudolf Clausius 01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rudolf_Clausius_01.jpg",
+    "author": "Picture taken by Theo Schafgans (1859–1907), Bonn; heliogravüre by Meisenbach, Riffarth & Co. Berlin. Scanned, image processed and uploaded by Kuebi = Armin Kübelbeck",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "boltzmann",
+    "name": "Ludwig Boltzmann",
+    "file": "Boltzmann2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Boltzmann2.jpg",
+    "author": "Unknown authorUnknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "coulomb",
+    "name": "Charles-Augustin de Coulomb",
+    "file": "Charles de Coulomb.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_de_Coulomb.png",
+    "author": "Louis Hierle",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "young",
+    "name": "Thomas Young (scientist)",
+    "file": "Thomas Young by Briggs cropped.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Young_by_Briggs_cropped.jpg",
+    "author": "Henry Perronet Briggs",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "kind": "by-sa"
+  },
+  {
+    "id": "faraday",
+    "name": "Michael Faraday",
+    "file": "Michael Faraday sitting crop.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Michael_Faraday_sitting_crop.jpg",
+    "author": "Unknown authorUnknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "maxwell",
+    "name": "James Clerk Maxwell",
+    "file": "James-Clerk-Maxwell-1831-1879.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:James-Clerk-Maxwell-1831-1879.jpg",
+    "author": "Unknown authorUnknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "hertz",
+    "name": "Heinrich Hertz",
+    "file": "HEINRICH HERTZ.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:HEINRICH_HERTZ.JPG",
+    "author": "Robert Krewaldt, Kaiserplatz 16, Bonn",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "roentgen",
+    "name": "Wilhelm Röntgen",
+    "file": "Wilhelm Conrad Röntgen (1888-1900), 88374 p.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wilhelm_Conrad_R%C3%B6ntgen_(1888-1900),_88374_p.jpg",
+    "author": "Erwin Hanfstaengl",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "laue",
+    "name": "Max von Laue",
+    "file": "Max von Laue 1914.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Max_von_Laue_1914.jpg",
+    "author": "Nobel foundation",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "bragg-wh",
+    "name": "William Henry Bragg",
+    "file": "Wh-bragg.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wh-bragg.jpg",
+    "author": "Nobel foundation",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "bragg-wl",
+    "name": "Lawrence Bragg",
+    "file": "Wl-bragg.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wl-bragg.jpg",
+    "author": "Nobel foundation",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "compton",
+    "name": "Arthur Compton",
+    "file": "Arthur Compton 1927.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Arthur_Compton_1927.jpg",
+    "author": "Unknown (Mondadori Publishers)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "franklin",
+    "name": "Rosalind Franklin",
+    "file": "Rosalind Franklin (retouched).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosalind_Franklin_(retouched).jpg",
+    "author": "MRC Laboratory of Molecular Biology",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "kind": "by-sa"
+  },
+  {
+    "id": "lorentz",
+    "name": "Hendrik Lorentz",
+    "file": "Nobelprijswinnaars. H.A. Lorentz (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nobelprijswinnaars._H.A._Lorentz_(cropped).jpg",
+    "author": "Unknown authorUnknown author",
+    "licence": "PDM-owner",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "einstein",
+    "name": "Albert Einstein",
+    "file": "Albert Einstein Head cleaned.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+    "author": "Oren Jack Turner",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "minkowski",
+    "name": "Hermann Minkowski",
+    "file": "De Raum zeit Minkowski Bild (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:De_Raum_zeit_Minkowski_Bild_(cropped).jpg",
+    "author": "Hermann Minkowski",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "planck",
+    "name": "Max Planck",
+    "file": "Max Planck (1858-1947).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Max_Planck_(1858-1947).jpg",
+    "author": "Unknown authorUnknown author, credited to Transocean Berlin (see imprint in the lower right corner)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "bohr",
+    "name": "Niels Bohr",
+    "file": "Niels Bohr.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Niels_Bohr.jpg",
+    "author": "The American Institute of Physics credits the photo [1] to AB Lagrelius & Westphal, which is the Swedish company used by the Nobel Foundation for most photos of its book series Les Prix Nobel.",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "debroglie",
+    "name": "Louis de Broglie",
+    "file": "Broglie Big.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Broglie_Big.jpg",
+    "author": "Unknown authorUnknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "schrodinger",
+    "name": "Erwin Schrödinger",
+    "file": "Erwin Schrödinger - Narodowe Archiwum Cyfrowe (1-E-939).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Erwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_(1-E-939).jpg",
+    "author": "Unknown authorUnknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "heisenberg",
+    "name": "Werner Heisenberg",
+    "file": "Werner Heisenberg Portrait (3x4 cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Werner_Heisenberg_Portrait_(3x4_cropped).jpg",
+    "author": "Unknown authorUnknown author",
+    "licence": "CC BY-SA 3.0 de",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "kind": "by-sa"
+  },
+  {
+    "id": "dirac",
+    "name": "Paul Dirac",
+    "file": "Paul Dirac, 1933.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paul_Dirac,_1933.jpg",
+    "author": "Nobel Foundation",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "eddington",
+    "name": "Arthur Eddington",
+    "file": "Arthur Stanley Eddington.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Arthur_Stanley_Eddington.jpg",
+    "author": "George Grantham Bain Collection, Library of Congress Prints and Photographs Division Washington, D.C.",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "curie",
+    "name": "Marie Curie",
+    "file": "Marie Curie c. 1920s.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg",
+    "author": "Henri Manuel",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "rutherford",
+    "name": "Ernest Rutherford",
+    "file": "Sir Ernest Rutherford LCCN2014716719 - restoration1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg",
+    "author": "Bain News Service, publisher Restored by: Bammesk",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "meitner",
+    "name": "Lise Meitner",
+    "file": "Lise Meitner NatGeo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lise_Meitner_NatGeo.jpg",
+    "author": "Harris & Ewing",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "fermi",
+    "name": "Enrico Fermi",
+    "file": "Enrico Fermi 1943-49.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg",
+    "author": "Department of Energy-Office of Public Affairs, restored by Yann",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "feynman",
+    "name": "Richard Feynman",
+    "file": "Richard Feynman Los Alamos ID badge (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Richard_Feynman_Los_Alamos_ID_badge_(cropped).jpg",
+    "author": "United States Army",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "higgs",
+    "name": "Peter Higgs",
+    "file": "Nobel Prize 24 2013 (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nobel_Prize_24_2013_(cropped).jpg",
+    "author": "Bengt Nyman",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "kind": "by"
+  },
+  {
+    "id": "lemaitre",
+    "name": "Georges Lemaître",
+    "file": "GLemaitre30.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:GLemaitre30.jpg",
+    "author": "Unknown authorUnknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "hubble",
+    "name": "Edwin Hubble",
+    "file": "Studio portrait photograph of Edwin Powell Hubble (cropped).JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Studio_portrait_photograph_of_Edwin_Powell_Hubble_(cropped).JPG",
+    "author": "Johan Hagemeyer",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "kind": "pd"
+  },
+  {
+    "id": "penzias",
+    "name": "Arno Allan Penzias",
+    "file": "32. Tagung 1982 Physiker; Beim Studentenabend Arno A. Penzias - W134Nr.119142 - Willy Pragher (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:32._Tagung_1982_Physiker;_Beim_Studentenabend_Arno_A._Penzias_-_W134Nr.119142_-_Willy_Pragher_(cropped).jpg",
+    "author": "Willy Pragher",
+    "licence": "CC BY 3.0 de",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+    "kind": "by"
+  },
+  {
+    "id": "wilson",
+    "name": "Robert Woodrow Wilson",
+    "file": "Robert W. Wilson.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Robert_W._Wilson.jpg",
+    "author": "Samtxts",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "kind": "by-sa"
+  }
+]
